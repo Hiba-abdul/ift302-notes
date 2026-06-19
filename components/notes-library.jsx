@@ -76,7 +76,7 @@ export default function NotesLibrary() {
               <Library className="size-4" aria-hidden="true" />
             </span>
             <span className="font-serif text-lg font-medium tracking-tight">
-              Marginalia
+              HibaNotes
             </span>
           </div>
           <button

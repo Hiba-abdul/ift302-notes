@@ -14,7 +14,7 @@ const fraunces = Fraunces({
 })
 
 export const metadata = {
-  title: 'Marginalia — Study Notes Library',
+  title: 'HibaNotes — Study Notes Library',
   description:
     'Upload, search, and download high-quality study notes. A premium, client-side library for students.',
   generator: 'v0.app',
